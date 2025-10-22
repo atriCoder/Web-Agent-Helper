@@ -22,4 +22,4 @@ async def query_api(q: Query):
         resp = answer_query(q.text)
         return {"answer": resp}
     except Exception as e:
-        raise HTTPException(500, str(e))
+        raise HTTPException(200, str(e))
